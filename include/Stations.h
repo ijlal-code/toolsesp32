@@ -4,7 +4,9 @@
 
 #include "Arduino.h"
 extern "C" {
-  #include "user_interface.h"
+  #include "#ifndef ESP32
+#include <user_interface.h>
+#endif"
 }
 #include "language.h"
 #include "SimpleList.h"

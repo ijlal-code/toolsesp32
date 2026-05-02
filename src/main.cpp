@@ -7,12 +7,20 @@ extern "C" {
     // Please follow this tutorial:
     // https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide
     // And be sure to have the right board selected
-  #include "user_interface.h"
+  #include "#ifndef ESP32
+#include <user_interface.h>
+#endif"
 }
 
 #include "EEPROMHelper.h"
 
-#include "src/ArduinoJson-v5.13.5/ArduinoJson.h"
+#include <Arduino.h>     // Wajib untuk PlatformIO
+#include <WiFi.h>        // Pengganti ESP8266WiFi.h
+#include <WebServer.h>   // Pengganti ESP8266WebServer.h
+#include <LITTLEFS.h>    // Sistem file ESP32[cite: 1]
+
+
+#include <ArduinoJson.h>"
 #if ARDUINOJSON_VERSION_MAJOR != 5
 // The software was build using ArduinoJson v5.x
 // version 6 is still in beta at the time of writing

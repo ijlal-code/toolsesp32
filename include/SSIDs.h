@@ -3,11 +3,13 @@
 #pragma once
 
 #include "Arduino.h"
-#include <ESP8266WiFi.h>
+#include <WiFi.h>
 extern "C" {
-  #include "user_interface.h"
+  #include "#ifndef ESP32
+#include <user_interface.h>
+#endif"
 }
-#include "src/ArduinoJson-v5.13.5/ArduinoJson.h"
+#include <ArduinoJson.h>"
 #include "language.h"
 #include "SimpleList.h"
 #include "Accesspoints.h"
